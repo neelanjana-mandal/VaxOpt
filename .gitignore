@@ -1,0 +1,36 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# Environment secrets
+.env
+.env.*
+
+# Generated data and large files
+data/raw/*
+data/processed/*
+results/figures/*
+results/reports/*
+
+# Keep folder structures in Git
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!results/figures/.gitkeep
+!results/reports/.gitkeep

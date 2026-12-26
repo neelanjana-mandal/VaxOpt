@@ -34,3 +34,7 @@ results/reports/*
 !data/processed/.gitkeep
 !results/figures/.gitkeep
 !results/reports/.gitkeep
+
+# Include essential reference data
+!data/raw/human_PMEL_P40967.fasta
+!data/processed/human_PMEL_metadata.json

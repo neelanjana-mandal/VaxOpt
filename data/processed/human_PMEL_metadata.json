@@ -1,0 +1,13 @@
+{
+    "project": "VaxOpt",
+    "protein_name": "Melanocyte protein PMEL",
+    "gene": "PMEL",
+    "organism": "Homo sapiens",
+    "uniprot_accession": "P40967",
+    "sequence_length_aa": 661,
+    "sequence_version": 2,
+    "sha256": "c2e9cc14b97d85829964a33da61aafed14fbf57775322a09e6f6421c79aab0a3",
+    "source": "UniProtKB",
+    "source_url": "https://rest.uniprot.org/uniprotkb/P40967.fasta",
+    "validation_status": "PASSED"
+}
